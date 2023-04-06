@@ -1,1 +1,1 @@
-.
+![](https://zapodaj.net/images/1b22a25dd3ef9.png).
