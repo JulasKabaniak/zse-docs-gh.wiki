@@ -1,1 +1,1 @@
-![](file:///C:/Users/julas/Downloads/Przechwytywanie.PNG)
+![](https://zapodaj.net/images/a38257215379a.png)
